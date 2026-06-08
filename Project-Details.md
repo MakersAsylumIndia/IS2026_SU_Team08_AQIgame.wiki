@@ -1,6 +1,5 @@
 ## Project Title
-Write the name of your project here.
-Example: “Smart Composting System”
+AQI GAME
 ___
 
 ## Problem Statement
