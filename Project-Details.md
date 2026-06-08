@@ -4,12 +4,13 @@ ___
 
 ## Problem Statement
 Briefly describe the problem you're solving and why it matters.
-Example: “Urban homes lack consistent plant care when owners are away. This system automates watering based on soil moisture levels.”
-___
+
+We are solving the problem of air pollution because it causes respiratory issues especially in india as well as causing rapid depletion of the ozone layer which leads to global warming.
 
 ## Solution
 Summarize how your project solves the problem using technology/design.
-___
+
+We will save the air by promoting the lifestyle of clean air through the reaction of our digital pet which needs clean air to thrive.
 
 ## Additional Information
 Is there any additional information you would like to share about this project - inspiration, future goals etc
