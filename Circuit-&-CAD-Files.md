@@ -3,7 +3,9 @@
 > _Add your circuit diagram and system architecture here._  
 > _Add the URL of the page created in CirkitDesigner or other similar tool that was used to generate the circuit diagram._  
 > _Upload your image in the repo (SVG and PNG) and embed it:_  
-
+https://app.cirkitdesigner.com/project/ce0fa45f-094d-4c54-907e-567c2c0fd923
+https://app.cirkitdesigner.com/project/03b77876-b932-48ee-856f-1f407797d321
+https://app.cirkitdesigner.com/project/1304fcf7-8809-4169-a970-2b4189655a1f
 ---
 
 ## 🧩 CAD Files
