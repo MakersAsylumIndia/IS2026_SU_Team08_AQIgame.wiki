@@ -21,3 +21,17 @@ ___
 ## TLDR
 Describe your project in 140 characters
 ___
+
+Air pollution, gas leaks, smoke, and poor indoor air quality affect millions of people every day. Most people have no way of knowing whether the air around them is safe until they start experiencing symptoms or an accident occurs.
+AirGuard Pro is a portable, battery-powered environmental safety device that continuously monitors the surrounding environment and provides real-time health and safety information through an intuitive display.
+
+Using multiple sensors, AirGuard Pro can detect:
+
+Air Quality (MQ135)
+
+•⁠  ⁠Polluted air
+•⁠  ⁠Harmful gases
+•⁠  ⁠Indoor air quality changes
+Smart Interface
+
+Using a rotary encoder and LCD display, users can navigate between different screens and instantly understand environmental conditions.
