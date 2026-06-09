@@ -15,6 +15,17 @@ We aim to encourage cleaner air and greater environmental awareness through an i
 ## Additional Information
 Is there any additional information you would like to share about this project - inspiration, future goals etc
 
+AirGuard Pro:
+
+•⁠  ⁠Collects multiple environmental parameters
+
+•⁠  ⁠Converts them into understandable warnings
+
+•⁠  ⁠Provides a professional user interface
+
+•⁠  ⁠Is portable and battery-powered
+
+•⁠  ⁠Can be expanded into an IoT product
 
 ___
 
