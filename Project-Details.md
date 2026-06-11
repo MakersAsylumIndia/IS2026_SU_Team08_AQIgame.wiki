@@ -1,5 +1,5 @@
 ## Project Title
-AQI GAME
+AirSense
 ___
 
 ## Problem Statement
